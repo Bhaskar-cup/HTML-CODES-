@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>M.Bhaskar | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #eef2f5;
+      color: #222;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 32px auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 24px #d3dae3;
+      padding: 40px 26px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      border-bottom: 2px solid #e0e6ed;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: #c5d1ea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 44px;
+      color: #4568dc;
+      font-weight: 700;
+      overflow: hidden;
+    }
+    .header-content h1 {
+      font-size: 2.1em;
+      margin: 0 0 0.28em 0;
+      font-weight: 700;
+    }
+    .header-content p {
+      font-size: 1.1em;
+      margin: 0 0 0.5em 0;
+      color: #555;
+    }
+    .header-content a {
+      text-decoration: none;
+      color: #2489ea;
+      font-size: 1.05em;
+    }
+    .section {
+      margin-bottom: 34px;
+    }
+    .section-title {
+      font-size: 1.16em;
+      letter-spacing: 1.2px;
+      font-weight: 500;
+      color: #4568dc;
+      border-bottom: 1.5px solid #e0e6ed;
+      margin-bottom: 15px;
+      padding-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-title > span {
+      color: #aaa;
+      font-size: 1.2em;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .badge {
+      background: #dde8f8;
+      color: #1b254b;
+      padding: 6px 13px;
+      border-radius: 30px;
+      font-size: 1em;
+      font-weight: 400;
+      box-shadow: 0 1px 4px #dde8f8;
+    }
+    .card-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .card-list li {
+      background: #f8fafe;
+      padding: 12px 17px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px #e0e4ee0c;
+    }
+    .cert-title {font-weight: bold; color: #123465;}
+    .cert-org {color: #567; margin-left: 5px;}
+    .proj-title {font-size: 1.09em; font-weight: bold;}
+    .proj-desc {margin: 7px 0 0 0; color: #555;}
+    .edu-card {
+      padding: 12px 5px;
+      border-left: 3.8px solid #4568dc;
+      background: #f1f4ff;
+      border-radius: 7px;
+      margin-bottom: 8px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.94em;
+      color: #888;
+      margin: 34px 0 0 0;
+      padding: 14px 0;
+      background: #f7f7fb;
+      border-radius: 0 0 10px 10px;
+    }
+    @media (max-width: 700px) {
+      .container { padding: 14px 3vw; }
+      .header { flex-direction: column; gap: 13px }
+      .avatar { width: 80px; height: 80px; font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="avatar"><img src="BHASKAR.JPG" alt=" M.Bhaskar" style="width: 100%; height: 100%; object-fit: cover;"></div>
+      <div class="header-content">
+        <h1>M.Bhaskar</h1>
+        <p>Student | Cybersecurity • Web Technology • Python<br>
+          Mohan Babu University, India</p>
+        <p>
+          <a href="mailto:mannemalabhaskar@gmail.com">mannemalabhaskar@gmail.com</a>&nbsp;&bull;&nbsp;
+          <a href="https://in.linkedin.com/in/bhaskar-mannemala-555195351" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span>🎯</span>About</div>
+      <p>
+        Passionate and detail-oriented Computer Science and Engineering student specializing in Cybersecurity, with solid expertise in Python, Linux, network security and hands-on projects, CTFs, and certifications. Interested in ethical hacking, bug bounty, and digital forensics.
+      </p>
+    </div>
+    
+  
+
+    <div class="section">
+      <div class="section-title"><span>🎓</span>Education</div>
+      <div class="edu-card">
+        <strong>Mohan Babu University</strong><br>
+        B.Tech, Computer Science Engineering (Cybersecurity), Aug 2023 - 2027
+      </div>
+      <div class="edu-card">
+        <strong>RavindraBharathi</strong><br>
+        Intermediate, MPC, Apr 2021 - Apr 2023<br>
+        Grade: 77%
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span>🚀</span>Projects</div>
+      <ul class="card-list">
+         <li>
+          <span class="proj-title">DBMS for Military Information and Resource Management</span><br>
+          <span class="proj-desc">
+           Designed and implemented a Military Database Management System using DBMS concepts to securely manage personnel, assets, and operations data. Developed relational schemas with normalization, enforced data integrity through constraints, and implemented SQL queries for efficient retrieval and analysis. Simulated scenarios for role-based access control and secure data handling to support military decision-making and resource management.
+            </span>
+        </li>
+        <li>
+          <span class="proj-title">IoT Smart Doorbell with Human & Animal Detection</span><br>
+          <span class="proj-desc">
+            Developed a Smart Doorbell System using IoT technologies with PIR sensor and camera module integration, enabling real-time visitor detection, image capture, and mobile notifications. Designed and tested the system using Proteus and Arduino IDE simulations to ensure reliability and enhance home security.
+          </span>
+        </li>
+         <li>
+          <span class="proj-title">Early-Stage Lung Cancer Detection using Machine Learning</span><br>
+          <span class="proj-desc">           
+           Designed and implemented an Early Lung Cancer Detection system using Machine Learning by leveraging CT scan image datasets (LIDC-IDRI, LUNA16). Applied preprocessing techniques (image enhancement, nodule segmentation), extracted features, and trained classification models (CNN, SVM) to differentiate malignant and benign nodules. Validated the model with performance metrics (accuracy, precision, recall, F1-score) to support improved clinical decision-making.
+           </span>
+        </li>
+        <!-- Add more projects here if needed -->
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title"><span>🌐</span>Languages</div>
+      <div class="badges">
+        <span class="badge">English (Professional Working)</span>
+        <span class="badge">Hindi (Elementary)</span>
+        <span class="badge">Telugu (Native or Bilingual)</span>
+        <!-- Add others if available -->
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    &copy; 2025 M.Bhaskar.<br>
+    <a href="mailto:mannemalabhaskar@gmail.com">Contact me</a> | <a href="https://in.linkedin.com/in/bhaskar-mannemala-555195351" target="_blank">LinkedIn</a>
+  </div>
+</body>
+</html>
